@@ -1,0 +1,6 @@
+.git
+build
+out
+__pycache__
+*.sqlite*
+.venv

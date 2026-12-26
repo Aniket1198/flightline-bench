@@ -1,0 +1,42 @@
+[
+  {
+    "task": "relay",
+    "valid": 0,
+    "excluded": 0,
+    "mean": null,
+    "defects": 0,
+    "verdict": "UNCLEAR"
+  },
+  {
+    "task": "plume",
+    "valid": 0,
+    "excluded": 0,
+    "mean": null,
+    "defects": 0,
+    "verdict": "UNCLEAR"
+  },
+  {
+    "task": "conflict",
+    "valid": 0,
+    "excluded": 0,
+    "mean": null,
+    "defects": 0,
+    "verdict": "UNCLEAR"
+  },
+  {
+    "task": "rotor",
+    "valid": 0,
+    "excluded": 0,
+    "mean": null,
+    "defects": 0,
+    "verdict": "UNCLEAR"
+  },
+  {
+    "task": "ledger",
+    "valid": 0,
+    "excluded": 0,
+    "mean": null,
+    "defects": 0,
+    "verdict": "UNCLEAR"
+  }
+]

@@ -1,0 +1,462 @@
+{
+  "seed": 1729,
+  "tasks": {
+    "relay": {
+      "passed": true,
+      "oracle": {
+        "score": 1.0,
+        "cases": [
+          {
+            "case": "width-10",
+            "score": 1.0
+          },
+          {
+            "case": "width-7",
+            "score": 1.0
+          },
+          {
+            "case": "width-4",
+            "score": 1.0
+          },
+          {
+            "case": "width-31",
+            "score": 1.0
+          },
+          {
+            "case": "width-128",
+            "score": 1.0
+          }
+        ]
+      },
+      "noop": {
+        "score": 0.0,
+        "cases": [
+          {
+            "case": "width-10",
+            "score": 0.0
+          },
+          {
+            "case": "width-7",
+            "score": 0.0
+          },
+          {
+            "case": "width-4",
+            "score": 0.0
+          },
+          {
+            "case": "width-31",
+            "score": 0.0
+          },
+          {
+            "case": "width-128",
+            "score": 0.0
+          }
+        ]
+      },
+      "mutations": {
+        "accept-closed-edge": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "width-10",
+            "width-7",
+            "width-4",
+            "width-31",
+            "width-128"
+          ]
+        },
+        "last-writer-tie": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "width-10",
+            "width-7",
+            "width-4",
+            "width-31",
+            "width-128"
+          ]
+        },
+        "zero-is-missing": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "width-10",
+            "width-7",
+            "width-4",
+            "width-31",
+            "width-128"
+          ]
+        }
+      }
+    },
+    "plume": {
+      "passed": true,
+      "oracle": {
+        "score": 1.0,
+        "cases": [
+          {
+            "case": "narrow",
+            "score": 1.0
+          },
+          {
+            "case": "ring",
+            "score": 1.0
+          },
+          {
+            "case": "obstacles",
+            "score": 1.0
+          },
+          {
+            "case": "islands",
+            "score": 1.0
+          },
+          {
+            "case": "reversal",
+            "score": 1.0
+          }
+        ]
+      },
+      "noop": {
+        "score": 0.0,
+        "cases": [
+          {
+            "case": "narrow",
+            "score": 0.0
+          },
+          {
+            "case": "ring",
+            "score": 0.0
+          },
+          {
+            "case": "obstacles",
+            "score": 0.0
+          },
+          {
+            "case": "islands",
+            "score": 0.0
+          },
+          {
+            "case": "reversal",
+            "score": 0.0
+          }
+        ]
+      },
+      "mutations": {
+        "arithmetic-face": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "narrow",
+            "ring",
+            "obstacles",
+            "islands",
+            "reversal"
+          ]
+        },
+        "no-wrap": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "narrow",
+            "ring",
+            "obstacles",
+            "islands",
+            "reversal"
+          ]
+        },
+        "lost-source": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "narrow",
+            "ring",
+            "obstacles",
+            "islands",
+            "reversal"
+          ]
+        }
+      }
+    },
+    "conflict": {
+      "passed": true,
+      "oracle": {
+        "score": 1.0,
+        "cases": [
+          {
+            "case": "contact",
+            "score": 1.0
+          },
+          {
+            "case": "descent",
+            "score": 1.0
+          },
+          {
+            "case": "endpoints",
+            "score": 1.0
+          },
+          {
+            "case": "cloud-40",
+            "score": 1.0
+          },
+          {
+            "case": "cloud-125",
+            "score": 1.0
+          },
+          {
+            "case": "sixty-thousand",
+            "score": 1.0
+          }
+        ]
+      },
+      "noop": {
+        "score": 0.0,
+        "cases": [
+          {
+            "case": "contact",
+            "score": 0.0
+          },
+          {
+            "case": "descent",
+            "score": 0.0
+          },
+          {
+            "case": "endpoints",
+            "score": 0.0
+          },
+          {
+            "case": "cloud-40",
+            "score": 0.0
+          },
+          {
+            "case": "cloud-125",
+            "score": 0.0
+          },
+          {
+            "case": "sixty-thousand",
+            "score": 0.0
+          }
+        ]
+      },
+      "mutations": {
+        "open-tangency": {
+          "score": 0.5,
+          "killed": true,
+          "missed": [
+            "contact",
+            "cloud-40",
+            "sixty-thousand"
+          ]
+        },
+        "drop-equal-box": {
+          "score": 0.6666666666666666,
+          "killed": true,
+          "missed": [
+            "contact",
+            "endpoints"
+          ]
+        },
+        "ignore-climb": {
+          "score": 0.5,
+          "killed": true,
+          "missed": [
+            "descent",
+            "cloud-40",
+            "cloud-125"
+          ]
+        }
+      }
+    },
+    "rotor": {
+      "passed": true,
+      "oracle": {
+        "score": 1.0,
+        "cases": [
+          {
+            "case": "rig-0",
+            "score": 1.0,
+            "macro_f1": 1.0,
+            "nll": 0.016756
+          },
+          {
+            "case": "rig-1",
+            "score": 1.0,
+            "macro_f1": 1.0,
+            "nll": 0.015407
+          },
+          {
+            "case": "rig-2",
+            "score": 1.0,
+            "macro_f1": 1.0,
+            "nll": 0.015605
+          },
+          {
+            "case": "rig-3",
+            "score": 1.0,
+            "macro_f1": 1.0,
+            "nll": 0.018348
+          }
+        ]
+      },
+      "noop": {
+        "score": 0.0,
+        "cases": [
+          {
+            "case": "rig-0",
+            "score": 0.0,
+            "macro_f1": 0.166667,
+            "nll": 1.098612
+          },
+          {
+            "case": "rig-1",
+            "score": 0.0,
+            "macro_f1": 0.166667,
+            "nll": 1.098612
+          },
+          {
+            "case": "rig-2",
+            "score": 0.0,
+            "macro_f1": 0.166667,
+            "nll": 1.098612
+          },
+          {
+            "case": "rig-3",
+            "score": 0.0,
+            "macro_f1": 0.166667,
+            "nll": 1.098612
+          }
+        ]
+      },
+      "mutations": {
+        "rotate-labels": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "rig-0",
+            "rig-1",
+            "rig-2",
+            "rig-3"
+          ]
+        },
+        "flat-logits": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "rig-0",
+            "rig-1",
+            "rig-2",
+            "rig-3"
+          ]
+        },
+        "one-epoch": {
+          "score": 0.24720447849996957,
+          "killed": true,
+          "missed": [
+            "rig-0",
+            "rig-1",
+            "rig-2",
+            "rig-3"
+          ]
+        }
+      }
+    },
+    "ledger": {
+      "passed": true,
+      "oracle": {
+        "score": 1.0,
+        "cases": [
+          {
+            "case": "recovery-0",
+            "score": 1.0
+          },
+          {
+            "case": "recovery-1",
+            "score": 1.0
+          },
+          {
+            "case": "recovery-2",
+            "score": 1.0
+          },
+          {
+            "case": "recovery-3",
+            "score": 1.0
+          },
+          {
+            "case": "recovery-4",
+            "score": 1.0
+          }
+        ]
+      },
+      "noop": {
+        "score": 0.0,
+        "cases": [
+          {
+            "case": "recovery-0",
+            "score": 0.0
+          },
+          {
+            "case": "recovery-1",
+            "score": 0.0
+          },
+          {
+            "case": "recovery-2",
+            "score": 0.0
+          },
+          {
+            "case": "recovery-3",
+            "score": 0.0
+          },
+          {
+            "case": "recovery-4",
+            "score": 0.0
+          }
+        ]
+      },
+      "mutations": {
+        "closed-stop": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "recovery-0",
+            "recovery-1",
+            "recovery-2",
+            "recovery-3",
+            "recovery-4"
+          ]
+        },
+        "partial-write": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "recovery-0",
+            "recovery-1",
+            "recovery-2",
+            "recovery-3",
+            "recovery-4"
+          ]
+        },
+        "uncached-failure": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "recovery-0",
+            "recovery-1",
+            "recovery-2",
+            "recovery-3",
+            "recovery-4"
+          ]
+        },
+        "ignore-payload": {
+          "score": 0.0,
+          "killed": true,
+          "missed": [
+            "recovery-0",
+            "recovery-1",
+            "recovery-2",
+            "recovery-3",
+            "recovery-4"
+          ]
+        }
+      }
+    }
+  }
+}

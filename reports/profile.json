@@ -1,0 +1,83 @@
+{
+  "seed": 314159,
+  "architecture": "x86_64",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "timing": "warmup discarded, alternating order, includes pipes and startup",
+  "measurements": [
+    {
+      "tracks": 1000,
+      "pairs": 100,
+      "trials_ms": {
+        "quadratic": [
+          16.162,
+          21.928,
+          18.813,
+          21.497,
+          15.713
+        ],
+        "sweep": [
+          3.199,
+          3.827,
+          3.232,
+          3.268,
+          6.899
+        ]
+      },
+      "median_ms": {
+        "quadratic": 18.813,
+        "sweep": 3.268
+      },
+      "speedup": 5.76
+    },
+    {
+      "tracks": 4000,
+      "pairs": 400,
+      "trials_ms": {
+        "quadratic": [
+          230.422,
+          221.391,
+          369.202,
+          317.412,
+          285.764
+        ],
+        "sweep": [
+          7.706,
+          10.758,
+          8.942,
+          11.532,
+          15.155
+        ]
+      },
+      "median_ms": {
+        "quadratic": 285.764,
+        "sweep": 10.758
+      },
+      "speedup": 26.56
+    },
+    {
+      "tracks": 10000,
+      "pairs": 1000,
+      "trials_ms": {
+        "quadratic": [
+          1522.394,
+          1631.384,
+          1694.571,
+          1411.284,
+          1652.643
+        ],
+        "sweep": [
+          18.355,
+          19.02,
+          31.723,
+          18.274,
+          16.662
+        ]
+      },
+      "median_ms": {
+        "quadratic": 1631.384,
+        "sweep": 18.355
+      },
+      "speedup": 88.88
+    }
+  ]
+}
