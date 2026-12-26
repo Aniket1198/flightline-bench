@@ -9,5 +9,6 @@ FROM toolchain AS audit
 RUN useradd --create-home reviewer
 WORKDIR /work
 COPY --chown=reviewer:reviewer . .
+RUN install -d -o reviewer -g reviewer /work/out /work/build
 USER reviewer
 CMD ["make", "check"]
