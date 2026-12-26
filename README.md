@@ -1,5 +1,7 @@
 # Flightline Bench
 
+[![Verify work samples](https://github.com/Aniket1198/flightline-bench/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/Aniket1198/flightline-bench/actions/workflows/check.yml)
+
 Five reproducible coding tasks built around flight telemetry, scientific computing and maintenance. Each project pairs an implementable specification with a starter, a working solution, a second way to check the result, and deliberately faulty variants.
 
 **Start with [continuous separation](tasks/conflict/instruction.md).** Two tracks can touch the boundary at a single instant between samples. The [C++ solution](tasks/conflict/solution/main.cpp) prunes pairs using swept boxes and then intersects the horizontal and vertical time intervals. The [judge](tasks/conflict/checks.py) checks the answer without relying on that index.
@@ -45,7 +47,7 @@ These [measurements](reports/profile.json) are specific to widely separated trac
 * [Discovery log](docs/discovery.md) explains the upstream ideas, scope decisions and a grading issue identified during development.
 * [Verification guide](docs/verification.md) explains scores, packaging, trust boundaries and trial review.
 * [Trial summary](reports/trials.json) deliberately leaves difficulty unresolved. There have been no agent rollouts.
-* [Workflow](.github/workflows/check.yml) defines repeatable build checks. The saved evidence comes from local runs. Docker, Harbor and hosted CI await execution.
+* [Workflow](.github/workflows/check.yml) runs the tests, replays the saved outcomes and exports the task packages. It then repeats the tests and audit inside Docker with networking disabled. See the [hosted build logs](https://github.com/Aniket1198/flightline-bench/actions) for the latest result. The JSON reports come from local runs. Harbor execution is still unverified.
 
 ## Provenance and scope
 
