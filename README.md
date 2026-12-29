@@ -48,9 +48,3 @@ These [measurements](reports/profile.json) are specific to widely separated trac
 * [Verification guide](docs/verification.md) explains scores, packaging, trust boundaries and trial review.
 * [Trial summary](reports/trials.json) deliberately leaves difficulty unresolved. There have been no agent rollouts.
 * [Workflow](.github/workflows/check.yml) runs the tests, replays the saved outcomes and exports the task packages. It then repeats the tests and audit inside Docker with networking disabled. See the [hosted build logs](https://github.com/Aniket1198/flightline-bench/actions) for the latest result. The JSON reports come from local runs. Harbor execution is still unverified.
-
-## Provenance and scope
-
-OpenAI Codex generated the implementation, synthetic fixtures, documentation and local test reports as an AI-assisted portfolio exercise. Public repositories used for conceptual research are linked in the discovery log. No upstream source code or flight records are included.
-
-These are compact benchmark prototypes, with no certification for operational use, production task acceptance, long-horizon difficulty or independent human review. For a blind assessment, keep fresh tests and grading logic outside the participant workspace. The public solutions make this repository useful for inspection and practice.
